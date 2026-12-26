@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мониторинг отрасли — Geckotouch</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:100%; height:100%; background:#0d1117; overflow:hidden;
+    font-family:'Segoe UI',Arial,sans-serif; color:#e6edf3; }
+  /* Холст фиксирован 1920x1080, масштабируется под любой экран */
+  #stage { position:absolute; left:50%; top:50%; width:1920px; height:1080px;
+    transform-origin:center center; }
+  .slide { position:absolute; inset:0; display:none; flex-direction:column;
+    justify-content:center; padding:64px 110px; }
+  .slide.active { display:flex; }
+  .kicker { font-size:26px; letter-spacing:.25em; text-transform:uppercase;
+    color:#58a6ff; margin-bottom:18px; font-weight:600; }
+  h1 { font-size:86px; line-height:1.1; font-weight:800; }
+  h2 { font-size:60px; margin-bottom:32px; font-weight:800; }
+  h2 .num { color:#58a6ff; }
+  .subtitle { font-size:32px; color:#9da7b3; margin-top:24px; max-width:80%; }
+  ul { list-style:none; }
+  li { font-size:34px; line-height:1.45; margin-bottom:26px; padding-left:40px; position:relative; }
+  li::before { content:"▸"; color:#58a6ff; position:absolute; left:0; }
+  li b { color:#fff; }
+  .meaning { margin-top:28px; background:#161b22; border-left:8px solid #f0b429;
+    padding:22px 30px; border-radius:0 12px 12px 0; font-size:30px; line-height:1.4; max-width:95%; }
+  .meaning b { color:#f0b429; }
+  .footer { position:absolute; bottom:28px; left:110px; right:110px; display:flex;
+    justify-content:space-between; font-size:20px; color:#6e7681; }
+  .brand { color:#f0b429; font-weight:700; }
+  .dots { position:absolute; bottom:24px; left:50%; transform:translateX(-50%);
+    display:flex; gap:12px; }
+  .dot { width:14px; height:14px; border-radius:50%; background:#30363d; cursor:pointer; }
+  .dot.on { background:#58a6ff; }
+  .warn { color:#f0b429; font-weight:600; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+<section class="slide active">
+  <div class="kicker">Еженедельный мониторинг · тестовый выпуск</div>
+  <h1>Интерактивные панели, профдисплеи<br>и digital signage в России</h1>
+  <p class="subtitle">Дайджест для <span class="brand">Geckotouch</span> · фокус: реестры Минпромторга,
+  продукты конкурентов, дистрибуция, регуляторика · 21 декабря 2026</p>
+  <div class="footer"><span>Geckotouch · Brand Intelligence</span><span>Источники: открытые, приоритет — профильные СМИ</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Реестры</div>
+  <h2><span class="num">01 /</span> Реестровые изменения</h2>
+  <ul>
+    <li><b>Stark Baikal исключены из реестра Минпромторга</b> — все панели Light Pro 2.0 (были 1-м уровнем, 144 балла). Производитель оспаривает решение.</li>
+    <li><b>«Гравитон» запустил производство</b> реестровых интерактивных панелей на российском процессоре — «первый уровень» (avclub.pro, 15.10.2026).</li>
+    <li><b>Exell EFM</b> — новая недорогая реестровая серия для образования и бизнеса (04.09.2026); серия <b>AMP</b> «всё в одном» для переговорных.</li>
+    <li><b>EliteBoard</b>: дисплеи в реестре, производство перенесено из Китая в Калужскую область.</li>
+  </ul>
+  <div class="meaning"><b>Для Geckotouch:</b> освобождение ниши Stark Baikal — окно для перехвата госзакупок; рост предложений 1-го уровня повышает конкуренцию в сегменте «суверенных» панелей.</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Продукты</div>
+  <h2><span class="num">02 /</span> Релизы и продуктовые новости конкурентов</h2>
+  <ul>
+    <li><b>Lumien Premier</b> — профдисплеи 43–98" в реестре, 4K/700 кд/м², отключаемые Wi-Fi/Bluetooth, режим 24/7, дистрибьютор — AUVIX.</li>
+    <li><b>LUMIEN</b> вышел в интерактивные доски 78–92" на оптической технологии, реестр Минпромторга.</li>
+    <li><b>Elittech</b>: линейки SE (digital signage) и BE (профдисплеи) включены в реестр (03.08.2026).</li>
+    <li><b>Exell EFH</b> — панели с процессором Baikal и Linux, сертифицированными ФСТЭК/ФСБ.</li>
+    <li><b>DIGIS «Эмеральд»</b> — новые интерактивные панели уже на складе.</li>
+  </ul>
+  <div class="meaning"><b>Для Geckotouch:</b> Lumien Premier конкурирует с профдисплеями Geckotouch в госсекторе. Отключаемые радиомодули как фича — повод усилить акцент на ИБ в материалах бренда.</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Дистрибуция</div>
+  <h2><span class="num">03 /</span> Партнёрства и каналы</h2>
+  <ul>
+    <li><b>Merlion × EliteBoard</b> — дистрибуторское соглашение, усиление канала по реестровым дисплеям (15.10.2026).</li>
+    <li><b>Treolan начинает поставки Geckotouch</b> — интерактивные комплексы, профдисплеи и LED-экраны доступнее партнёрам.</li>
+    <li><b>X-Com</b> пополнила портфель маркой Geckotouch; OCS ранее включила профдисплеи Geckotouch 43–75".</li>
+    <li><b>AUVIX</b> — эксклюзивный дистрибьютор Lumien Premier; складские остатки профдисплеев (09.12.2026).</li>
+    <li><b>Тендерная активность:</b> закупка панели Geckotouch Interactive 75SR на B2B-Center (17.11.2026).</li>
+  </ul>
+  <div class="meaning"><b>Для Geckotouch:</b> расширение дистрибуции (Treolan, X-Com, OCS) — сильный плюс против Lumien+AUVIX и Merlion×EliteBoard; мониторить тендеры по ОКПД2 26.20.13.</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Бренд</div>
+  <h2><span class="num">04 /</span> Geckotouch: позиция на рынке</h2>
+  <ul>
+    <li>Модели <b>Interactive 75RK и 65RK</b> — в топ-10 интерактивных панелей из реестра Минпромторга 2024–2025.</li>
+    <li><b>ММСО 2026</b> (1–2 апреля) — самый масштабный стенд компании на ключевой отраслевой выставке.</li>
+    <li>Совместимость с <b>«Ред ОС»</b> (сертификат с «Ред Софт») — поддержка отечественных ОС как преимущество.</li>
+    <li>Розница: панели 65–85" от ~239 000 ₽; линейка 65/75/86/98" закрывает все сценарии — от переговорных до лекционных залов.</li>
+  </ul>
+  <div class="meaning"><b>Вывод:</b> конкуренты активно строят нарратив «суверенитета» (Baikal, ФСТЭК/Linux). Ответный акцент на собственные реестровые статусы и ИБ-фичи — приоритет бренд-коммуникаций.</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Рынок</div>
+  <h2><span class="num">05 /</span> Digital signage: тренды 2026</h2>
+  <ul>
+    <li>OOH Mag: обзор <b>трендов Digital Signage 2026</b> — взгляд производителей и интеграторов (12.04.2026).</li>
+    <li>Ритейл-2026: <b>no-code редакторы</b> для маркетологов, облачные платформы, импортозамещение.</li>
+    <li>Реклама в ритейле: <b>891 млрд ₽ (2025) → 1 283 млрд ₽ (2026)</b> — цифровые экраны как канал продаж.</li>
+    <li>No-code и облачные CMS снижают порог входа — спрос смещается от «железа» к экосистеме ПО + контент.</li>
+  </ul>
+  <div class="meaning"><b>Для Geckotouch:</b> рост рынка DS — окно для продвижения встроенного ПО панелей; no-code-тренд стоит отразить в продуктовой дорожной карте и маркетинге.</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Регуляторика</div>
+  <h2><span class="num">06 /</span> Правила закупок: что важно</h2>
+  <ul>
+    <li>Интерактивные панели — ОКПД2 26.20.13, <b>позиция 197 перечня № 2 ПП № 1875</b>: заявки со 2-м уровнем приравниваются к иностранным при наличии 1-го.</li>
+    <li>Письмо Минфина от 17.10.2025 № 24-06-09/100680: правило приравнивания при комплексном объекте закупки.</li>
+    <li>ПО (ОКПД2 58.29, позиция 146 перечня № 1) — <b>прямой запрет</b> на иностранное ПО, в т.ч. в составе ПАК.</li>
+    <li>Проверка реестровых записей — на ГИСП (gisp.gov.ru); статус может меняться (кейс Stark Baikal).</li>
+  </ul>
+  <div class="meaning"><b>Для Geckotouch:</b> первый уровень реестровых записей — прямое преимущество в 44-ФЗ; верифицировать статусы всех записей Geckotouch и отслеживать исключения конкурентов.</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Итоги</div>
+  <h2><span class="num">07 /</span> Ключевые выводы</h2>
+  <ul>
+    <li><span class="warn">Возможность:</span> исключение Stark Baikal из реестра — освобождение доли госзакупок в сегменте 1-го уровня.</li>
+    <li><span class="warn">Риск:</span> наступление Lumien (профдисплеи, AUVIX) и усиление EliteBoard (Merlion) в дистрибуции.</li>
+    <li><span class="warn">Тренд:</span> нарратив «суверенитета» (Baikal, ФСТЭК/Linux) становится стандартом отрасли.</li>
+    <li><span class="warn">Действия:</span> акцент на ИБ-фичи и реестровые статусы; no-code/облачный сценарий DS-ПО; мониторинг тендеров по ОКПД2 26.20.13.</li>
+  </ul>
+  <div class="footer"><span>Geckotouch · Brand Intelligence</span><span>Тестовый выпуск</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Источники</div>
+  <h2><span class="num">08 /</span> Источники выпуска</h2>
+  <ul style="font-size:24px; line-height:1.5;">
+    <li>vk.ru/wall-177129873_29809 — исключение Stark Baikal из реестра</li>
+    <li>avclub.pro — «Гравитон»: панели 1-го уровня; DIGIS «Эмеральд»</li>
+    <li>cnews.ru — Merlion × EliteBoard; Geckotouch × «Ред Софт»; X-Com</li>
+    <li>lumien.ru — Premier, интерактивные доски; auvix.ru — склад дисплеев</li>
+    <li>exelltech.ru — серии EFM, AMP, EFH; elittech.ru — SE/BE в реестре</li>
+    <li>geckotouch.ru — Treolan начинает поставки; ММСО 2026</li>
+    <li>sostav.ru / OOH Mag — тренды DS 2026; rb.ru — реклама в ритейле; btlpult.ru</li>
+    <li>smart-mate.ru — разбор ПП № 1875, уровни реестра, письмо Минфина</li>
+    <li>it-concept16.ru — топ-10 панелей из реестра 2024–2025; vdex.ru — цены</li>
+  </ul>
+  <div class="meaning" style="border-left-color:#8b949e;"><b>Примечание:</b> тестовый выпуск охватывает открытые данные за последние месяцы. Регулярные выпуски фильтруются за прошедшую неделю с честной пометкой об отсутствии изменений.</div>
+</section>
+
+<div class="dots"></div>
+</div>
+
+<script>
+  /* ===== Интеграционный API ===== */
+  const params = new URLSearchParams(location.search);
+  const AUTOSTART = params.get('autoplay') !== '0';      // autoplay=0 — без автопрокрутки
+  const INTERVAL  = Math.max(5, parseInt(params.get('interval') || '12', 10)) * 1000;
+  const START     = Math.min(Math.max(1, parseInt(params.get('slide') || '1', 10)), 99);
+
+  const slides = document.querySelectorAll('.slide');
+  const dotsBox = document.querySelector('.dots');
+  let i = 0, timer = null;
+
+  /* Масштабирование холста 1920x1080 под любое окно */
+  function fit() {
+    const s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    document.getElementById('stage').style.transform = 'translate(-50%,-50%) scale(' + s + ')';
+  }
+  window.addEventListener('resize', fit); fit();
+
+  slides.forEach((s, n) => {
+    const d = document.createElement('div');
+    d.className = 'dot' + (n === 0 ? ' on' : '');
+    d.onclick = () => go(n);
+    dotsBox.appendChild(d);
+  });
+  const dots = document.querySelectorAll('.dot');
+
+  function go(n) {
+    slides[i].classList.remove('active'); dots[i].classList.remove('on');
+    i = (n + slides.length) % slides.length;
+    slides[i].classList.add('active'); dots[i].classList.add('on');
+    if (timer) { clearInterval(timer); }
+    if (AUTOSTART) { timer = setInterval(() => go(i + 1), INTERVAL); }
+  }
+
+  /* Управление с клавиатуры */
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') go(i + 1);
+    if (e.key === 'ArrowLeft') go(i - 1);
+  });
+
+  /* Управление извне: postMessage({action:'next'|'prev'|'go', slide:N}) */
+  window.addEventListener('message', e => {
+    const d = e.data || {};
+    if (d.action === 'next') go(i + 1);
+    else if (d.action === 'prev') go(i - 1);
+    else if (d.action === 'go' && typeof d.slide === 'number') go(d.slide - 1);
+  });
+
+  go(START - 1);
+</script>
+</body>
+</html>
