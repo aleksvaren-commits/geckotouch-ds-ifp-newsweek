@@ -1,0 +1,25 @@
+name: Weekly report update
+on:
+  schedule:
+    - cron: '45 6 * * 1'    # пн 09:45 МСК (06:45 UTC), после моего запуска в 9:00
+  workflow_dispatch:          # + кнопка ручного запуска в разделе Actions
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download fresh report
+        run: |
+          curl -sL --fail "ССЫЛКА_НА_ФАЙЛ" -o monitoring_digest_geckotouch_ds.html
+          grep -q "slide" monitoring_digest_geckotouch_ds.html   # защита от битого скачивания
+      - name: Commit & push
+        run: |
+          git config user.name "ds-bot"
+          git config user.email "ds-bot@users.noreply.github.com"
+          git add monitoring_digest_geckotouch_ds.html
+          git diff --cached --quiet || git commit -m "Weekly report $(date +%F)"
+          git push
