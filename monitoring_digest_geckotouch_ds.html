@@ -3,12 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Мониторинг отрасли — Geckotouch</title>
+<title>Мониторинг отрасли — Geckotouch · выпуск от 28.12.2026</title>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
   html,body { width:100%; height:100%; background:#0d1117; overflow:hidden;
     font-family:'Segoe UI',Arial,sans-serif; color:#e6edf3; }
-  /* Холст фиксирован 1920x1080, масштабируется под любой экран */
   #stage { position:absolute; left:50%; top:50%; width:1920px; height:1080px;
     transform-origin:center center; }
   .slide { position:absolute; inset:0; display:none; flex-direction:column;
@@ -19,7 +18,7 @@
   h1 { font-size:86px; line-height:1.1; font-weight:800; }
   h2 { font-size:60px; margin-bottom:32px; font-weight:800; }
   h2 .num { color:#58a6ff; }
-  .subtitle { font-size:32px; color:#9da7b3; margin-top:24px; max-width:80%; }
+  .subtitle { font-size:32px; color:#9da7b3; margin-top:24px; max-width:85%; }
   ul { list-style:none; }
   li { font-size:34px; line-height:1.45; margin-bottom:26px; padding-left:40px; position:relative; }
   li::before { content:"▸"; color:#58a6ff; position:absolute; left:0; }
@@ -27,6 +26,7 @@
   .meaning { margin-top:28px; background:#161b22; border-left:8px solid #f0b429;
     padding:22px 30px; border-radius:0 12px 12px 0; font-size:30px; line-height:1.4; max-width:95%; }
   .meaning b { color:#f0b429; }
+  .meaning.gray { border-left-color:#8b949e; }
   .footer { position:absolute; bottom:28px; left:110px; right:110px; display:flex;
     justify-content:space-between; font-size:20px; color:#6e7681; }
   .brand { color:#f0b429; font-weight:700; }
@@ -35,129 +35,111 @@
   .dot { width:14px; height:14px; border-radius:50%; background:#30363d; cursor:pointer; }
   .dot.on { background:#58a6ff; }
   .warn { color:#f0b429; font-weight:600; }
+  .ok { color:#3fb950; font-weight:600; }
 </style>
+<base target="_blank">
 </head>
 <body>
 <div id="stage">
 
 <section class="slide active">
-  <div class="kicker">Еженедельный мониторинг · тестовый выпуск</div>
+  <div class="kicker">Еженедельный мониторинг · выпуск №2</div>
   <h1>Интерактивные панели, профдисплеи<br>и digital signage в России</h1>
-  <p class="subtitle">Дайджест для <span class="brand">Geckotouch</span> · фокус: реестры Минпромторга,
-  продукты конкурентов, дистрибуция, регуляторика · 21 декабря 2026</p>
+  <p class="subtitle">Дайджест для <span class="brand">Geckotouch</span> · период: 21–28 декабря 2026 ·
+  реестры, конкуренты, дистрибуция, регуляторика</p>
   <div class="footer"><span>Geckotouch · Brand Intelligence</span><span>Источники: открытые, приоритет — профильные СМИ</span></div>
 </section>
 
 <section class="slide">
-  <div class="kicker">Реестры</div>
-  <h2><span class="num">01 /</span> Реестровые изменения</h2>
+  <div class="kicker">Итог недели</div>
+  <h2><span class="num">01 /</span> Сводка: неделя спокойная</h2>
   <ul>
-    <li><b>Stark Baikal исключены из реестра Минпромторга</b> — все панели Light Pro 2.0 (были 1-м уровнем, 144 балла). Производитель оспаривает решение.</li>
-    <li><b>«Гравитон» запустил производство</b> реестровых интерактивных панелей на российском процессоре — «первый уровень» (avclub.pro, 15.10.2026).</li>
-    <li><b>Exell EFM</b> — новая недорогая реестровая серия для образования и бизнеса (04.09.2026); серия <b>AMP</b> «всё в одном» для переговорных.</li>
-    <li><b>EliteBoard</b>: дисплеи в реестре, производство перенесено из Китая в Калужскую область.</li>
+    <li><span class="ok">Реестры:</span> существенных включений/исключений по интерактивным панелям, профдисплеям и DS-ПО за неделю <b>не зафиксировано</b>.</li>
+    <li><span class="warn">Активность:</span> предновогодние промо конкурентов — DIGIS раздаёт стойки к панелям «Эмеральд» и снижает цены на комплекты SMART.</li>
+    <li><span class="warn">Отраслевые СМИ:</span> UVATRON расширил линейку управления проАВ (25.12); обсуждается судьба Jupiter Systems (23.12).</li>
+    <li><span class="warn">Регуляторика:</span> ПП № 1704 (09.12) отодвигает сроки требований к совместимости ПО в реестре Минцифры — больше времени на подготовку.</li>
+    <li><span class="ok">Geckotouch:</span> публичных новостей за неделю нет — тишина в информационном поле бренда.</li>
   </ul>
-  <div class="meaning"><b>Для Geckotouch:</b> освобождение ниши Stark Baikal — окно для перехвата госзакупок; рост предложений 1-го уровня повышает конкуренцию в сегменте «суверенных» панелей.</div>
+  <div class="meaning"><b>Для Geckotouch:</b> окно для контрнаступления в коммуникациях — пока конкуренты заняты распродажами, новогодний период удачно для публикаций бренда и закрепления реестровых преимуществ.</div>
 </section>
 
 <section class="slide">
-  <div class="kicker">Продукты</div>
-  <h2><span class="num">02 /</span> Релизы и продуктовые новости конкурентов</h2>
+  <div class="kicker">Конкуренты</div>
+  <h2><span class="num">02 /</span> Промо и ценовая активность</h2>
   <ul>
-    <li><b>Lumien Premier</b> — профдисплеи 43–98" в реестре, 4K/700 кд/м², отключаемые Wi-Fi/Bluetooth, режим 24/7, дистрибьютор — AUVIX.</li>
-    <li><b>LUMIEN</b> вышел в интерактивные доски 78–92" на оптической технологии, реестр Минпромторга.</li>
-    <li><b>Elittech</b>: линейки SE (digital signage) и BE (профдисплеи) включены в реестр (03.08.2026).</li>
-    <li><b>Exell EFH</b> — панели с процессором Baikal и Linux, сертифицированными ФСТЭК/ФСБ.</li>
-    <li><b>DIGIS «Эмеральд»</b> — новые интерактивные панели уже на складе.</li>
+    <li><b>DIGIS:</b> до 30.12.2026 — мобильная стойка DSM-P1060CL в подарок к панелям «Эмеральд» EML651/EML652/EML752 (65″–75″).</li>
+    <li><b>DIGIS:</b> до 31.12.2026 — спеццена на комплекты «интерактивная доска SMART + проектор Exell + крепление» для учебных классов.</li>
+    <li><b>Рынок в целом:</b> ряд дистрибьюторов в декабре давал скидки 10–11% на панели 65–75″ — предновогодняя ценовая война в нише.</li>
   </ul>
-  <div class="meaning"><b>Для Geckotouch:</b> Lumien Premier конкурирует с профдисплеями Geckotouch в госсекторе. Отключаемые радиомодули как фича — повод усилить акцент на ИБ в материалах бренда.</div>
+  <div class="meaning"><b>Для Geckotouch:</b> промо DIGIS — тактика удержания партнёров в конце года. Важно отследить, сохранятся ли цены после 30.12: если нет — окно для январских коммуникаций «стабильная цена Geckotouch». Бандлы «панель + стойка» — ход, который легко повторить и перекрыть.</div>
 </section>
 
 <section class="slide">
-  <div class="kicker">Дистрибуция</div>
-  <h2><span class="num">03 /</span> Партнёрства и каналы</h2>
+  <div class="kicker">Отраслевые СМИ</div>
+  <h2><span class="num">03 /</span> Пульс рынка AV</h2>
   <ul>
-    <li><b>Merlion × EliteBoard</b> — дистрибуторское соглашение, усиление канала по реестровым дисплеям (15.10.2026).</li>
-    <li><b>Treolan начинает поставки Geckotouch</b> — интерактивные комплексы, профдисплеи и LED-экраны доступнее партнёрам.</li>
-    <li><b>X-Com</b> пополнила портфель маркой Geckotouch; OCS ранее включила профдисплеи Geckotouch 43–75".</li>
-    <li><b>AUVIX</b> — эксклюзивный дистрибьютор Lumien Premier; складские остатки профдисплеев (09.12.2026).</li>
-    <li><b>Тендерная активность:</b> закупка панели Geckotouch Interactive 75SR на B2B-Center (17.11.2026).</li>
+    <li><b>UVATRON</b> расширил линейку оборудования для управления проАВ-системами (АВ Клуб, 25.12.2026) — усиление сегмента управления и коммутации.</li>
+    <li><b>Jupiter Systems:</b> в профильных СМИ обсуждается возможное закрытие компании (23.12.2026) — поставщик процессоров видеостен; ситуация уточняется.</li>
+    <li><b>Тренд профдисплеев 2026:</b> заказчики требуют 24/7, яркость 500–800 кд/м², централизованное управление по сети, энергоэффективность.</li>
   </ul>
-  <div class="meaning"><b>Для Geckotouch:</b> расширение дистрибуции (Treolan, X-Com, OCS) — сильный плюс против Lumien+AUVIX и Merlion×EliteBoard; мониторить тендеры по ОКПД2 26.20.13.</div>
-</section>
-
-<section class="slide">
-  <div class="kicker">Бренд</div>
-  <h2><span class="num">04 /</span> Geckotouch: позиция на рынке</h2>
-  <ul>
-    <li>Модели <b>Interactive 75RK и 65RK</b> — в топ-10 интерактивных панелей из реестра Минпромторга 2024–2025.</li>
-    <li><b>ММСО 2026</b> (1–2 апреля) — самый масштабный стенд компании на ключевой отраслевой выставке.</li>
-    <li>Совместимость с <b>«Ред ОС»</b> (сертификат с «Ред Софт») — поддержка отечественных ОС как преимущество.</li>
-    <li>Розница: панели 65–85" от ~239 000 ₽; линейка 65/75/86/98" закрывает все сценарии — от переговорных до лекционных залов.</li>
-  </ul>
-  <div class="meaning"><b>Вывод:</b> конкуренты активно строят нарратив «суверенитета» (Baikal, ФСТЭК/Linux). Ответный акцент на собственные реестровые статусы и ИБ-фичи — приоритет бренд-коммуникаций.</div>
-</section>
-
-<section class="slide">
-  <div class="kicker">Рынок</div>
-  <h2><span class="num">05 /</span> Digital signage: тренды 2026</h2>
-  <ul>
-    <li>OOH Mag: обзор <b>трендов Digital Signage 2026</b> — взгляд производителей и интеграторов (12.04.2026).</li>
-    <li>Ритейл-2026: <b>no-code редакторы</b> для маркетологов, облачные платформы, импортозамещение.</li>
-    <li>Реклама в ритейле: <b>891 млрд ₽ (2025) → 1 283 млрд ₽ (2026)</b> — цифровые экраны как канал продаж.</li>
-    <li>No-code и облачные CMS снижают порог входа — спрос смещается от «железа» к экосистеме ПО + контент.</li>
-  </ul>
-  <div class="meaning"><b>Для Geckotouch:</b> рост рынка DS — окно для продвижения встроенного ПО панелей; no-code-тренд стоит отразить в продуктовой дорожной карте и маркетинге.</div>
+  <div class="meaning"><b>Для Geckotouch:</b> если слухи о Jupiter подтвердятся — на рынке видеостен освобождается ниша: владельцам систем понадобятся альтернативы и миграция. Профдисплеи Geckotouch с LAN-управлением и режимом 24/7 прямо попадают в топ-требований заказчиков — материал для продающих материалов и тендерных заявок.</div>
 </section>
 
 <section class="slide">
   <div class="kicker">Регуляторика</div>
-  <h2><span class="num">06 /</span> Правила закупок: что важно</h2>
+  <h2><span class="num">04 /</span> Реестр ПО: отсрочка этапов совместимости</h2>
   <ul>
-    <li>Интерактивные панели — ОКПД2 26.20.13, <b>позиция 197 перечня № 2 ПП № 1875</b>: заявки со 2-м уровнем приравниваются к иностранным при наличии 1-го.</li>
-    <li>Письмо Минфина от 17.10.2025 № 24-06-09/100680: правило приравнивания при комплексном объекте закупки.</li>
-    <li>ПО (ОКПД2 58.29, позиция 146 перечня № 1) — <b>прямой запрет</b> на иностранное ПО, в т.ч. в составе ПАК.</li>
-    <li>Проверка реестровых записей — на ГИСП (gisp.gov.ru); статус может меняться (кейс Stark Baikal).</li>
+    <li><b>Постановление Правительства № 1704 от 09.12.2026</b> внесло изменения в акты по реестру российского ПО; в силу — с 1 марта 2027 года.</li>
+    <li>Сроки обязательной совместимости ПО с отечественными ОС сдвинуты: с 01.01.2027 на <b>01.01.2028</b>, с 01.06.2027 на <b>01.06.2028</b>, с 01.01.2028 на <b>01.01.2029</b>.</li>
+    <li>Суть реформы в силе: обязательная совместимость минимум с двумя ОС из перечня, отметка о «доверенном ПО» в реестровой записи, ежегодный контроль соответствия.</li>
   </ul>
-  <div class="meaning"><b>Для Geckotouch:</b> первый уровень реестровых записей — прямое преимущество в 44-ФЗ; верифицировать статусы всех записей Geckotouch и отслеживать исключения конкурентов.</div>
+  <div class="meaning"><b>Для Geckotouch:</b> больше времени на приведение ПО панелей и DS-софта к требованиям совместимости — но отметка «доверенное ПО» станет сильным конкурентным козырем. Рекомендация: использовать отсрочку для досрочной сертификации и первым получить маркировку в коммуникациях.</div>
 </section>
 
 <section class="slide">
-  <div class="kicker">Итоги</div>
-  <h2><span class="num">07 /</span> Ключевые выводы</h2>
+  <div class="kicker">Рынок</div>
+  <h2><span class="num">05 /</span> Digital signage в России: контекст</h2>
   <ul>
-    <li><span class="warn">Возможность:</span> исключение Stark Baikal из реестра — освобождение доли госзакупок в сегменте 1-го уровня.</li>
-    <li><span class="warn">Риск:</span> наступление Lumien (профдисплеи, AUVIX) и усиление EliteBoard (Merlion) в дистрибуции.</li>
-    <li><span class="warn">Тренд:</span> нарратив «суверенитета» (Baikal, ФСТЭК/Linux) становится стандартом отрасли.</li>
-    <li><span class="warn">Действия:</span> акцент на ИБ-фичи и реестровые статусы; no-code/облачный сценарий DS-ПО; мониторинг тендеров по ОКПД2 26.20.13.</li>
+    <li>Рынок коммерческих дисплеев РФ в 2025 году превысил <b>18 млрд ₽</b>, прирост ~20% г/г; растут ПВЗ маркетплейсов, медицина, музейный сектор.</li>
+    <li>Доля российских производителей в узких/нестандартных LCD выросла <b>с 12% (2022) до 35%+ (2026)</b> — локализация как структурный сдвиг.</li>
+    <li>Стандарт закупки 2026: <b>4K от 43″, 500–800 кд/м², облачная CMS, антивандал IK10</b>, сертификаты под 44-ФЗ/223-ФЗ в базовой комплектации.</li>
   </ul>
-  <div class="footer"><span>Geckotouch · Brand Intelligence</span><span>Тестовый выпуск</span></div>
+  <div class="meaning"><b>Для Geckotouch:</b> рынок растёт на 20% в год и смещается в сторону российских производителей — попутный ветер для бренда. Проверьте, что сертификационный пакет и IK10/температурные диапазоны у линеек Geckotouch заявлены так же явно, как у конкурентов.</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Выводы</div>
+  <h2><span class="num">06 /</span> Рекомендации на январь</h2>
+  <ul>
+    <li><span class="warn">Коммуникации:</span> новогоднее окно низкой активности конкурентов — время для публикаций Geckotouch и закрепления реестровых преимуществ.</li>
+    <li><span class="warn">Цены:</span> отследить откат промо DIGIS после 30.12 — подготовить январское ценовое предложение.</li>
+    <li><span class="warn">Регуляторика:</span> запустить досрочную подготовку к требованиям совместимости ПО (ПП № 1704) — целиться в статус «доверенное ПО».</li>
+    <li><span class="warn">Продукт:</span> явно заявить в материалах 24/7, LAN-управление, 4K, IK10 — это новый стандарт тендерных ТЗ.</li>
+    <li><span class="warn">Мониторинг:</span> следим за судьбой Jupiter Systems — возможность в нише видеостен.</li>
+  </ul>
+  <div class="footer"><span>Geckotouch · Brand Intelligence</span><span>Выпуск №2 · 28.12.2026</span></div>
 </section>
 
 <section class="slide">
   <div class="kicker">Источники</div>
-  <h2><span class="num">08 /</span> Источники выпуска</h2>
-  <ul style="font-size:24px; line-height:1.5;">
-    <li>vk.ru/wall-177129873_29809 — исключение Stark Baikal из реестра</li>
-    <li>avclub.pro — «Гравитон»: панели 1-го уровня; DIGIS «Эмеральд»</li>
-    <li>cnews.ru — Merlion × EliteBoard; Geckotouch × «Ред Софт»; X-Com</li>
-    <li>lumien.ru — Premier, интерактивные доски; auvix.ru — склад дисплеев</li>
-    <li>exelltech.ru — серии EFM, AMP, EFH; elittech.ru — SE/BE в реестре</li>
-    <li>geckotouch.ru — Treolan начинает поставки; ММСО 2026</li>
-    <li>sostav.ru / OOH Mag — тренды DS 2026; rb.ru — реклама в ритейле; btlpult.ru</li>
-    <li>smart-mate.ru — разбор ПП № 1875, уровни реестра, письмо Минфина</li>
-    <li>it-concept16.ru — топ-10 панелей из реестра 2024–2025; vdex.ru — цены</li>
+  <h2><span class="num">07 /</span> Источники выпуска</h2>
+  <ul style="font-size:26px; line-height:1.55;">
+    <li>avclub.pro — UVATRON расширил линейку управления проАВ (25.12.2026); «Jupiter Systems закрывается?» (23.12.2026)</li>
+    <li>digis.ru / iduce.ru — акция «Стойка в подарок к панели Эмеральд» (до 30.12.2026)</li>
+    <li>digis.ru — спеццена на комплекты SMART + Exell (до 31.12.2026)</li>
+    <li>publication.pravo.gov.ru / consultant.ru — Постановление Правительства РФ № 1704 от 09.12.2026</li>
+    <li>btlscreen.ru — «Тренды digital signage 2026: что меняется в России»</li>
+    <li>Реестр Минпромторга (ГИСП), реестр российского ПО (reestr.digital.gov.ru) — проверка изменений за неделю</li>
   </ul>
-  <div class="meaning" style="border-left-color:#8b949e;"><b>Примечание:</b> тестовый выпуск охватывает открытые данные за последние месяцы. Регулярные выпуски фильтруются за прошедшую неделю с честной пометкой об отсутствии изменений.</div>
+  <div class="meaning gray"><b>Честная пометка:</b> существенных реестровых изменений и продуктовых релизов за 21–28 декабря 2026 не выявлено. Регуляторная новость (ПП № 1704) датирована 09.12.2026 — включена, так как не попадала в предыдущие выпуски и имеет прямое влияние на DS-ПО.</div>
 </section>
 
 <div class="dots"></div>
 </div>
 
 <script>
-  /* ===== Интеграционный API ===== */
   const params = new URLSearchParams(location.search);
-  const AUTOSTART = params.get('autoplay') !== '0';      // autoplay=0 — без автопрокрутки
+  const AUTOSTART = params.get('autoplay') !== '0';
   const INTERVAL  = Math.max(5, parseInt(params.get('interval') || '12', 10)) * 1000;
   const START     = Math.min(Math.max(1, parseInt(params.get('slide') || '1', 10)), 99);
 
@@ -165,7 +147,6 @@
   const dotsBox = document.querySelector('.dots');
   let i = 0, timer = null;
 
-  /* Масштабирование холста 1920x1080 под любое окно */
   function fit() {
     const s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
     document.getElementById('stage').style.transform = 'translate(-50%,-50%) scale(' + s + ')';
@@ -187,21 +168,16 @@
     if (timer) { clearInterval(timer); }
     if (AUTOSTART) { timer = setInterval(() => go(i + 1), INTERVAL); }
   }
-
-  /* Управление с клавиатуры */
   document.addEventListener('keydown', e => {
     if (e.key === 'ArrowRight') go(i + 1);
     if (e.key === 'ArrowLeft') go(i - 1);
   });
-
-  /* Управление извне: postMessage({action:'next'|'prev'|'go', slide:N}) */
   window.addEventListener('message', e => {
     const d = e.data || {};
     if (d.action === 'next') go(i + 1);
     else if (d.action === 'prev') go(i - 1);
     else if (d.action === 'go' && typeof d.slide === 'number') go(d.slide - 1);
   });
-
   go(START - 1);
 </script>
 </body>
